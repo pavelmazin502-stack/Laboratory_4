@@ -1,0 +1,3 @@
+/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/build/CMakeFiles/lr4.dir
+/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/build/CMakeFiles/edit_cache.dir
+/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/build/CMakeFiles/rebuild_cache.dir

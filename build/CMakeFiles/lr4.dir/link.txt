@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/lr4.dir/link.d CMakeFiles/lr4.dir/main.cpp.o CMakeFiles/lr4.dir/cpp_files/primitives.cpp.o CMakeFiles/lr4.dir/cpp_files/student.cpp.o CMakeFiles/lr4.dir/cpp_files/task1.cpp.o CMakeFiles/lr4.dir/cpp_files/task2.cpp.o CMakeFiles/lr4.dir/cpp_files/task3.cpp.o -o lr4

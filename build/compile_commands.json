@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/build",
+  "command": "/usr/bin/c++  -I\"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/h_files\" -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/lr4.dir/main.cpp.o -c \"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/main.cpp\"",
+  "file": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/main.cpp",
+  "output": "CMakeFiles/lr4.dir/main.cpp.o"
+},
+{
+  "directory": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/build",
+  "command": "/usr/bin/c++  -I\"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/h_files\" -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/lr4.dir/cpp_files/primitives.cpp.o -c \"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/cpp_files/primitives.cpp\"",
+  "file": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/cpp_files/primitives.cpp",
+  "output": "CMakeFiles/lr4.dir/cpp_files/primitives.cpp.o"
+},
+{
+  "directory": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/build",
+  "command": "/usr/bin/c++  -I\"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/h_files\" -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/lr4.dir/cpp_files/student.cpp.o -c \"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/cpp_files/student.cpp\"",
+  "file": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/cpp_files/student.cpp",
+  "output": "CMakeFiles/lr4.dir/cpp_files/student.cpp.o"
+},
+{
+  "directory": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/build",
+  "command": "/usr/bin/c++  -I\"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/h_files\" -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/lr4.dir/cpp_files/task1.cpp.o -c \"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/cpp_files/task1.cpp\"",
+  "file": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/cpp_files/task1.cpp",
+  "output": "CMakeFiles/lr4.dir/cpp_files/task1.cpp.o"
+},
+{
+  "directory": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/build",
+  "command": "/usr/bin/c++  -I\"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/h_files\" -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/lr4.dir/cpp_files/task2.cpp.o -c \"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/cpp_files/task2.cpp\"",
+  "file": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/cpp_files/task2.cpp",
+  "output": "CMakeFiles/lr4.dir/cpp_files/task2.cpp.o"
+},
+{
+  "directory": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/build",
+  "command": "/usr/bin/c++  -I\"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/h_files\" -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/lr4.dir/cpp_files/task3.cpp.o -c \"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/cpp_files/task3.cpp\"",
+  "file": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_4/cpp_files/task3.cpp",
+  "output": "CMakeFiles/lr4.dir/cpp_files/task3.cpp.o"
+}
+]
